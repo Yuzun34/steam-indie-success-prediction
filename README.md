@@ -42,13 +42,13 @@ macOS ve Linux’ta ilk komutta `python3`, sonraki komutlarda `.venv/bin/python`
 
 Komut, analizi baştan çalıştırıp [HTML raporunu](reports/steam_indie.html) yeniler. GitHub sürümündeki tablolar ve grafikler [sabitlenmiş paket sürümleriyle](requirements.txt) alınan çıktılardır. Özgün Colab tesliminde doğrulama F1 skoru 0,5056 ve test F1 skoru 0,5088 idi. Aynı veri ve model ayarlarıyla yapılan yerel çalıştırmada küçük farklar gözlendi.
 
-## Ekip
+## Katkıda bulunanlar
 
 **BIL361 Veri Bilimine Giriş · Grup 06**
 
-| Katkıda bulunan | Sorumluluk |
-| --- | --- |
-| Efrail Toprak Şengül | Veri temizleme ve öznitelik mühendisliği |
-| Samet Erilter | Keşifsel analiz, görselleştirme ve hipotez testleri |
-| Yusuf Uzun | Modelleme, çapraz doğrulama ve hiperparametre araması |
-| Yiğit Koçak | Etik, sınırlılıklar, öneriler ve kaynakça |
+| Ekip üyesi | GitHub | Sorumluluk |
+| --- | --- | --- |
+| Efrail Toprak Şengül | [@efrailsengul](https://github.com/efrailsengul) | Veri temizleme ve öznitelik mühendisliği |
+| Samet Erilter | [@SametERILTER](https://github.com/SametERILTER) | Keşifsel analiz, görselleştirme ve hipotez testleri |
+| Yusuf Uzun | [@Yuzun34](https://github.com/Yuzun34) | Modelleme, çapraz doğrulama ve hiperparametre araması |
+| Yiğit Koçak | [@YigitKck](https://github.com/YigitKck) | Etik, sınırlılıklar, öneriler ve kaynakça |
