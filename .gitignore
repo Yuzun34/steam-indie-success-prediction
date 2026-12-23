@@ -1,0 +1,25 @@
+# Öğrenci numaralarını içeren özgün ders teslimleri
+/BIL361_Grup06_Notebook.ipynb
+/BIL361_Grup06_Notebook.html
+
+# Yerel veri ve kimlik bilgileri
+*.csv
+*.zip
+/data/*
+!/data/README.md
+.env
+.env.*
+kaggle.json
+
+# Python ve Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editörler ve işletim sistemi
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
